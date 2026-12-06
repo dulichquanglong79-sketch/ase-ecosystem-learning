@@ -1,13 +1,3 @@
-
-
-
-
-
-
-
-
-
-
 # My Web3 and Base Ecosystem Learning Journey
 
 ## Introduction
