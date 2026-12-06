@@ -1,3 +1,4 @@
+
 # My Web3 and Base Ecosystem Learning Journey
 
 ## Introduction
@@ -23,4 +24,9 @@ My goal is to learn how decentralized applications work, understand smart contra
 4. Contribute meaningful updates to GitHub repositories.
 5. Become an active member of the Web3 community.
 
+## Daily Progress
+
+I will continuously update this repository with my learning notes, experiments, and progress in the Web3 ecosystem.
+
+**Learning, Building, and Contributing to Web3!**
 
